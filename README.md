@@ -68,7 +68,7 @@ It includes domain-specific examples where Bad Code is improved into clean, main
 ## Usage / استفاده
 1. Clone the repository / کلون کردن مخزن:
 ```bash
-git clone https://github.com/your-username/solid-best-practices-in-php.git
+git clone https://github.com/nourollahr/solid-best-practices-in-php.git
 ```
 
 2. Explore the folders for each principle and domain / پوشه‌ها را برای هر اصل و حوزه بررسی کنید.
